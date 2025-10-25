@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeTunes - Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1 class="app-name">VibeTunes</h1>
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search for songs, artists, or albums...">
+        <button id="search-button">🔍</button>
+      </div>
+    </header>
+
+    <!-- Main Player -->
+    <section class="player-section">
+      <div class="album-cover-container">
+        <img id="album-cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1170&q=80" alt="Album Cover">
+      </div>
+      <div class="song-info">
+        <h2 id="song-title">Blinding Lights</h2>
+        <p id="artist-name">The Weeknd</p>
+      </div>
+      <div class="player-controls-container">
+        <div class="progress-container">
+          <div class="progress-time">
+            <span id="current-time">1:30</span>
+            <span id="total-time">4:30</span>
+          </div>
+          <div id="progress-bar">
+            <div id="progress"></div>
+          </div>
+        </div>
+        <div class="player-controls">
+          <button class="control-btn" id="previous-button">⏮</button>
+          <button class="control-btn" id="play-button">▶</button>
+          <button class="control-btn" id="next-button">⏭</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Tracks -->
+    <section class="top-tracks-section">
+      <h2 class="section-title">Top Tracks</h2>
+      <div class="tracks-container">
+        <!-- Track 1 -->
+        <div class="track-card" data-title="Levitating" data-artist="Dua Lipa" data-cover="https://cdn-images.dzcdn.net/images/cover/3c5cd0eb919ff9a7767b8ac7acc89e40/1900x1900-000000-80-0-0.jpg">
+          <img class="track-cover" src="https://cdn-images.dzcdn.net/images/cover/3c5cd0eb919ff9a7767b8ac7acc89e40/1900x1900-000000-80-0-0.jpg" alt="Track Cover">
+          <div class="track-info">
+            <p class="track-name">Levitating</p>
+            <p class="track-artist">Dua Lipa</p>
+          </div>
+        </div>
+
+        <!-- Track 2 -->
+        <div class="track-card" data-title="Stay" data-artist="The Kid LAROI, Justin Bieber" data-cover="https://images.genius.com/cd085ac3e3266b1d7af750c367855fda.1000x1000x1.png">
+          <img class="track-cover" src="https://images.genius.com/cd085ac3e3266b1d7af750c367855fda.1000x1000x1.png" alt="Track Cover">
+          <div class="track-info">
+            <p class="track-name">Stay</p>
+            <p class="track-artist">The Kid LAROI, Justin Bieber</p>
+          </div>
+        </div>
+
+        <!-- Track 3 -->
+        <div class="track-card" data-title="Good 4 U" data-artist="Olivia Rodrigo" data-cover="https://upload.wikimedia.org/wikipedia/en/3/3e/Olivia_Rodrigo_-_Good_4_U.png">
+          <img class="track-cover" src="https://upload.wikimedia.org/wikipedia/en/3/3e/Olivia_Rodrigo_-_Good_4_U.png" alt="Track Cover">
+          <div class="track-info">
+            <p class="track-name">Good 4 U</p>
+            <p class="track-artist">Olivia Rodrigo</p>
+          </div>
+        </div>
+
+        <!-- Track 4 -->
+        <div class="track-card" data-title="Save Your Tears" data-artist="The Weeknd" data-cover="https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/1900x1900-000000-80-0-0.jpg">
+          <img class="track-cover" src="https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/1900x1900-000000-80-0-0.jpg" alt="Track Cover">
+          <div class="track-info">
+            <p class="track-name">Save Your Tears</p>
+            <p class="track-artist">The Weeknd</p>
+          </div>
+        </div>
+
+        <!-- Track 5 -->
+        <div class="track-card" data-title="Kiss Me More" data-artist="Doja Cat ft. SZA" data-cover="https://upload.wikimedia.org/wikipedia/en/b/b1/Doja_Cat_-_Kiss_Me_More.png">
+          <img class="track-cover" src="https://upload.wikimedia.org/wikipedia/en/b/b1/Doja_Cat_-_Kiss_Me_More.png" alt="Track Cover">
+          <div class="track-info">
+            <p class="track-name">Kiss Me More</p>
+            <p class="track-artist">Doja Cat ft. SZA</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
